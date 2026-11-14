@@ -1,0 +1,19 @@
+{
+  "results": [
+    "state idle",
+    "state listening",
+    "state finishing",
+    "state inserted",
+    "state recover",
+    "state mic",
+    "microphone, preference, vocabulary and Escape",
+    "recovery inserts into demo and focuses destination",
+    "history selection and mocked clipboard success/failure",
+    "keyboard tab navigation",
+    "listening → finishing → inserted",
+    "cancel processing prevents late demo insertion",
+    "390px viewport: no overflow, panel fits, reduced motion"
+  ],
+  "errors": [],
+  "scope": "Isolated Chromium, file URL. No native GTK, microphone, ASR or real clipboard verification."
+}

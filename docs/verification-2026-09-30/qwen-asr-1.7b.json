@@ -1,0 +1,197 @@
+[
+  {
+    "event": "ready",
+    "model": "qwen-asr-1.7b",
+    "seconds": 11.703
+  },
+  {
+    "case": "1272-128104-0000",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+    "text": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+    "audio_seconds": 5.855,
+    "seconds": 5.865,
+    "word_errors": 1,
+    "reference_words": 17
+  },
+  {
+    "case": "1272-128104-0001",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+    "text": "Nor is Mister Quilter's manner less interesting than his matter.",
+    "audio_seconds": 4.815,
+    "seconds": 3.787,
+    "word_errors": 0,
+    "reference_words": 11
+  },
+  {
+    "case": "1272-128104-0002",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND",
+    "text": "He tells us that at this festive season of the year, with Christmas and roast beef looming before us, similes drawn from eating and its results occur most readily to the mind.",
+    "audio_seconds": 12.485,
+    "seconds": 8.904,
+    "word_errors": 0,
+    "reference_words": 32
+  },
+  {
+    "case": "1272-128104-0003",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA",
+    "text": "He has grave doubts whether Sir Frederick Leighton's work is really Greek after all, and can discover in it but little of rocky Ithaca.",
+    "audio_seconds": 9.9,
+    "seconds": 7.283,
+    "word_errors": 0,
+    "reference_words": 25
+  },
+  {
+    "case": "1272-128104-0004",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "LINNELL'S PICTURES ARE A SORT OF UP GUARDS AND AT EM PAINTINGS AND MASON'S EXQUISITE IDYLLS ARE AS NATIONAL AS A JINGO POEM MISTER BIRKET FOSTER'S LANDSCAPES SMILE AT ONE MUCH IN THE SAME WAY THAT MISTER CARKER USED TO FLASH HIS TEETH AND MISTER JOHN COLLIER GIVES HIS SITTER A CHEERFUL SLAP ON THE BACK BEFORE HE SAYS LIKE A SHAMPOOER IN A TURKISH BATH NEXT MAN",
+    "text": "Linell's pictures are a sort of upguards and Adam paintings, and Mason's exquisite idylls are as national as a jingo poem. Mister Birkit Foster's landscapes smile at one much in the same way that Mister Carker used to flash his teeth, and Mister John Collier gives his sitter a cheerful slap on the back before he says, like a shampooer in a Turkish bath, \"Next man.\"",
+    "audio_seconds": 29.4,
+    "seconds": 20.885,
+    "word_errors": 6,
+    "reference_words": 71
+  },
+  {
+    "case": "1272-128104-0005",
+    "kind": "natural",
+    "model": "qwen-asr-1.7b",
+    "reference": "IT IS OBVIOUSLY UNNECESSARY FOR US TO POINT OUT HOW LUMINOUS THESE CRITICISMS ARE HOW DELICATE IN EXPRESSION",
+    "text": "It is obviously unnecessary for us to point out how luminous these criticisms are, how delicate in expression.",
+    "audio_seconds": 9.01,
+    "seconds": 6.916,
+    "word_errors": 0,
+    "reference_words": 18
+  },
+  {
+    "case": "instructions",
+    "kind": "synthetic",
+    "model": "qwen-asr-1.7b",
+    "reference": "Please change the button colour. Do not change the login behaviour. Keep the existing keyboard shortcuts. Actually make the button green instead of blue. Run the tests before you finish. Do not deploy anything yet.",
+    "text": "Please change the button color. Do not change the login behavior. Keep the existing keyboard shortcuts. Actually, make the button green instead of blue. Run the tests before you finish. Do not deploy anything yet.",
+    "audio_seconds": 18.984,
+    "seconds": 14.126,
+    "word_errors": 2,
+    "reference_words": 35
+  },
+  {
+    "case": "context",
+    "kind": "synthetic",
+    "model": "qwen-asr-1.7b",
+    "reference": "There is a problem with the way the application handles the last few words when I stop speaking in the middle of a sentence. Please investigate the cause and preserve every instruction. Keep the final words.",
+    "text": "There is a problem with the way the application handles the last few words when I stop speaking in the middle of a sentence. Please investigate the cause and preserve every instruction. Keep the final words.",
+    "audio_seconds": 17.27,
+    "seconds": 13.167,
+    "word_errors": 0,
+    "reference_words": 36
+  },
+  {
+    "case": "deadline",
+    "kind": "synthetic",
+    "model": "qwen-asr-1.7b",
+    "reference": "Please examine the application carefully and identify the problem with the keyboard shortcuts before making any changes to the way it records audio and sends the final words to the editor. Preserve the existing settings and make sure the application keeps working while I speak. Do not remove any instructions or replace the names with different words. Run the tests and explain exactly what changed and what still needs to be checked. Keep the final words.",
+    "text": "Please examine the application carefully and identify the problem with the keyboard shortcuts before making any changes to the way it records audio and sends the final words to the editor. Preserve the existing settings and make sure the application keeps working while I speak. Do not remove any instructions or replace the names with different words. Run the tests and explain exactly what changed and what still needs to be checked. Keep the final words.",
+    "audio_seconds": 30.175,
+    "seconds": 22.706,
+    "word_errors": 0,
+    "reference_words": 76
+  },
+  {
+    "case": "negation",
+    "kind": "challenge",
+    "model": "qwen-asr-1.7b",
+    "reference": "Do not delete the backup. Disable the preview, but do not disable authentication. Explain the cause before editing another file. Keep the final words.",
+    "text": "Do not delete the markup. Disable the preview, but do not disable authentication. Explain the cause before editing another file. Keep the final words.",
+    "audio_seconds": 10.624,
+    "seconds": 7.681,
+    "word_errors": 1,
+    "reference_words": 24
+  },
+  {
+    "case": "german",
+    "kind": "challenge",
+    "model": "qwen-asr-1.7b",
+    "reference": "Bitte \u00e4ndere nur die Farbe der Schaltfl\u00e4che. L\u00f6sche keine Dateien und ver\u00f6ffentliche die Anwendung noch nicht. Pr\u00fcfe zuerst die Tastenkombinationen. Erkl\u00e4re die Ursache, bevor du eine andere Datei bearbeitest.",
+    "text": "Bitte \u00e4ndern nur die Farbe der Schaltfl\u00e4che. L\u00f6sche keine Dateien und ver\u00f6ffentliche die Anwendung noch nicht. Pr\u00fcfe zuerst die Tastenkombinationen. Erkl\u00e4re die Ursache, bevor du an eine andere Datei bearbeitest.",
+    "audio_seconds": 13.437,
+    "seconds": 12.104,
+    "word_errors": 2,
+    "reference_words": 29
+  },
+  {
+    "case": "german_correction",
+    "kind": "challenge",
+    "model": "qwen-asr-1.7b",
+    "reference": "Stelle das Zeitlimit auf zweiundvierzig Sekunden. Nein, ich meine vierundzwanzig Sekunden. Die Anzahl der Versuche bleibt bei drei. Bewahre die letzten W\u00f6rter.",
+    "text": "Stelle das Zeitlimit auf zweiundvierzig Sekunden. Nein, ich meine vierundzwanzig Sekunden. Die Anzahl der Versuche bleibt drei. Bewahre die letzten W\u00f6rter.",
+    "audio_seconds": 11.008,
+    "seconds": 9.706,
+    "word_errors": 1,
+    "reference_words": 22
+  },
+  {
+    "case": "silence",
+    "kind": "silence",
+    "model": "qwen-asr-1.7b",
+    "reference": "",
+    "text": "",
+    "audio_seconds": 1.0,
+    "seconds": 1.394,
+    "word_errors": 0,
+    "reference_words": 0
+  },
+  {
+    "case": "quiet_noise",
+    "kind": "silence",
+    "model": "qwen-asr-1.7b",
+    "reference": "",
+    "text": "",
+    "audio_seconds": 2.0,
+    "seconds": 1.707,
+    "word_errors": 0,
+    "reference_words": 0
+  },
+  {
+    "summary": "natural",
+    "model": "qwen-asr-1.7b",
+    "word_errors": 7,
+    "reference_words": 174,
+    "seconds": 53.64,
+    "audio_seconds": 71.465,
+    "peak_rss_mib": 3541.8
+  },
+  {
+    "summary": "synthetic",
+    "model": "qwen-asr-1.7b",
+    "word_errors": 2,
+    "reference_words": 147,
+    "seconds": 49.999,
+    "audio_seconds": 66.429,
+    "peak_rss_mib": 3541.8
+  },
+  {
+    "summary": "challenge",
+    "model": "qwen-asr-1.7b",
+    "word_errors": 4,
+    "reference_words": 75,
+    "seconds": 29.491,
+    "audio_seconds": 35.069,
+    "peak_rss_mib": 3541.8
+  },
+  {
+    "summary": "silence",
+    "model": "qwen-asr-1.7b",
+    "word_errors": 0,
+    "reference_words": 0,
+    "seconds": 3.101,
+    "audio_seconds": 3.0,
+    "peak_rss_mib": 3541.8
+  }
+]

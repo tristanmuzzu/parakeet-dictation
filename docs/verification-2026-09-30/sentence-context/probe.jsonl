@@ -1,0 +1,30 @@
+{"case": "look_at", "mode": "left", "duration": 1.9295, "text": "I would like you to take a look at.", "seconds": 0.829}
+{"case": "look_at", "mode": "right", "duration": 3.2035, "text": "The image on the screen, and explain what should change.", "seconds": 1.017}
+{"case": "look_at", "mode": "whole_pause", "duration": 7.133, "text": "I would like you to take a look at the image on the screen and explain what should change.", "seconds": 1.622}
+{"case": "look_at", "mode": "whole_tight", "duration": 5.133, "text": "I would like you to take a look at the image on the screen and explain what should change.", "seconds": 1.486}
+{"case": "look_at", "mode": "last4_tight", "duration": 5.133, "text": "I would like you to take a look at the image on the screen and explain what should change.", "seconds": 1.572}
+{"case": "gets", "mode": "left", "duration": 1.932, "text": "Please make a shape that gets.", "seconds": 0.654}
+{"case": "gets", "mode": "right", "duration": 3.1668125, "text": "smaller and smaller until it disappears through the hole.", "seconds": 0.94}
+{"case": "gets", "mode": "whole_pause", "duration": 7.0988125, "text": "Please make a shape that gets smaller and smaller until it disappears through the hole.", "seconds": 1.672}
+{"case": "gets", "mode": "whole_tight", "duration": 5.0988125, "text": "Please make a shape that gets smaller and smaller until it disappears through the hole.", "seconds": 1.193}
+{"case": "gets", "mode": "last4_tight", "duration": 5.0988125, "text": "Please make a shape that gets smaller and smaller until it disappears through the hole.", "seconds": 1.175}
+{"case": "if", "mode": "left", "duration": 1.3906875, "text": "It might be nice of if...", "seconds": 0.691}
+{"case": "if", "mode": "right", "duration": 2.596625, "text": "All of the sheets were stacked above each other.", "seconds": 0.98}
+{"case": "if", "mode": "whole_pause", "duration": 5.9873125, "text": "It might be nicer if all of the sheets were stacked above each other.", "seconds": 1.657}
+{"case": "if", "mode": "whole_tight", "duration": 3.9873125, "text": "It might be nicer if all of the sheets were stacked above each other.", "seconds": 1.142}
+{"case": "if", "mode": "last4_tight", "duration": 3.9873125, "text": "It might be nicer if all of the sheets were stacked above each other.", "seconds": 1.089}
+{"case": "complete", "mode": "left", "duration": 1.8393125, "text": "Do not disable encryption.", "seconds": 0.669}
+{"case": "complete", "mode": "right", "duration": 3.6763125, "text": "Keep the preview turned off, and preserve the final words.", "seconds": 1.03}
+{"case": "complete", "mode": "whole_pause", "duration": 7.515625, "text": "Do not disable encryption. Keep the preview turned off, and preserve the final words.", "seconds": 1.848}
+{"case": "complete", "mode": "whole_tight", "duration": 5.515625, "text": "Do not disable encryption, keep the preview turned off, and preserve the final words.", "seconds": 1.624}
+{"case": "complete", "mode": "last4_tight", "duration": 5.515625, "text": "Do not disable encryption, keep the preview turned off, and preserve the final words.", "seconds": 1.58}
+{"case": "restart", "mode": "left", "duration": 1.683875, "text": "I would like to change the", "seconds": 0.631}
+{"case": "restart", "mode": "right", "duration": 3.4868125, "text": "Actually leave it alone, and keep the current settings.", "seconds": 1.024}
+{"case": "restart", "mode": "whole_pause", "duration": 7.1706875, "text": "I would like to change the. Actually, leave it alone, and keep the current settings.", "seconds": 1.911}
+{"case": "restart", "mode": "whole_tight", "duration": 5.1706875, "text": "I would like to change the actually leave it alone and keep the current settings.", "seconds": 1.596}
+{"case": "restart", "mode": "last4_tight", "duration": 5.1706875, "text": "I would like to change the actually leave it alone and keep the current settings.", "seconds": 1.561}
+{"case": "correction", "mode": "left", "duration": 2.5405625, "text": "Set the timeout to 42 seconds.", "seconds": 0.785}
+{"case": "correction", "mode": "right", "duration": 3.3894375, "text": "Sorry make that 24 seconds with 3 retries.", "seconds": 0.98}
+{"case": "correction", "mode": "whole_pause", "duration": 7.93, "text": "Set the timeout to 42 seconds. Sorry, make that 24 seconds with 3 retries.", "seconds": 1.826}
+{"case": "correction", "mode": "whole_tight", "duration": 5.93, "text": "Set the timeout to 42 seconds. Sorry, make that 24 seconds with 3 retries.", "seconds": 1.723}
+{"case": "correction", "mode": "last4_tight", "duration": 5.93, "text": "Set the timeout to 42 seconds. Sorry, make that 24 seconds with 3 retries.", "seconds": 1.67}

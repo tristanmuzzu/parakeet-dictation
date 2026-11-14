@@ -1,0 +1,67 @@
+[
+  {
+    "script": "tests/test_commands.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_dcblocker.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_dictionary.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_live_edit.py",
+    "exit_code": 0,
+    "tests": 6
+  },
+  {
+    "script": "tests/test_prompt_editor.py",
+    "exit_code": 0,
+    "tests": 9
+  },
+  {
+    "script": "tests/test_qwen_speech.py",
+    "exit_code": 0,
+    "tests": 9
+  },
+  {
+    "script": "tests/test_reliability.py",
+    "exit_code": 0,
+    "tests": 35
+  },
+  {
+    "script": "tests/test_screen_metrics.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_segmenter.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_session_plumbing.py",
+    "exit_code": 0,
+    "tests": null
+  },
+  {
+    "script": "tests/test_speech_models.py",
+    "exit_code": 0,
+    "tests": 8
+  },
+  {
+    "script": "tests/test_transcribe_speech.py",
+    "exit_code": 0,
+    "tests": 7
+  },
+  {
+    "script": "tests/test_whisper_speech.py",
+    "exit_code": 0,
+    "tests": 5
+  }
+]

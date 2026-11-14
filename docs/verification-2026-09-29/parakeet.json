@@ -1,0 +1,144 @@
+[
+  {
+    "event": "ready",
+    "model": "parakeet",
+    "seconds": 6.454
+  },
+  {
+    "case": "1272-128104-0000",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+    "text": "mister Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+    "audio_seconds": 5.855,
+    "seconds": 1.143,
+    "word_errors": 0,
+    "reference_words": 17
+  },
+  {
+    "case": "1272-128104-0001",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+    "text": "Nor is mister Quilter's manner less interesting than his matter.",
+    "audio_seconds": 4.815,
+    "seconds": 0.923,
+    "word_errors": 0,
+    "reference_words": 11
+  },
+  {
+    "case": "1272-128104-0002",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND",
+    "text": "He tells us that at this festive season of the year, with Christmas and roast beef looming before us, similes drawn from eating and its results occur most readily to the mind.",
+    "audio_seconds": 12.485,
+    "seconds": 2.013,
+    "word_errors": 0,
+    "reference_words": 32
+  },
+  {
+    "case": "1272-128104-0003",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA",
+    "text": "He has grave doubts whether Sir Frederick Leighton's work is really Greek after all, and can discover in it but little of Rocky Ithaca.",
+    "audio_seconds": 9.9,
+    "seconds": 1.668,
+    "word_errors": 0,
+    "reference_words": 25
+  },
+  {
+    "case": "1272-128104-0004",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "LINNELL'S PICTURES ARE A SORT OF UP GUARDS AND AT EM PAINTINGS AND MASON'S EXQUISITE IDYLLS ARE AS NATIONAL AS A JINGO POEM MISTER BIRKET FOSTER'S LANDSCAPES SMILE AT ONE MUCH IN THE SAME WAY THAT MISTER CARKER USED TO FLASH HIS TEETH AND MISTER JOHN COLLIER GIVES HIS SITTER A CHEERFUL SLAP ON THE BACK BEFORE HE SAYS LIKE A SHAMPOOER IN A TURKISH BATH NEXT MAN",
+    "text": "Linnell's pictures are a sort of Up Guards and Adam paintings, and Mason's exquisite idols are as national as a jingo poem. mister Burkett Foster's landscapes smile at one much in the same way that mister Carker used to flash his teeth. And mister John Collier gives his sitter a cheerful slap on the back, before he says, like a shampooer in a Turkish bath Next man",
+    "audio_seconds": 29.4,
+    "seconds": 4.234,
+    "word_errors": 4,
+    "reference_words": 71
+  },
+  {
+    "case": "1272-128104-0005",
+    "kind": "natural",
+    "model": "parakeet",
+    "reference": "IT IS OBVIOUSLY UNNECESSARY FOR US TO POINT OUT HOW LUMINOUS THESE CRITICISMS ARE HOW DELICATE IN EXPRESSION",
+    "text": "It is obviously unnecessary for us to point out how luminous these criticisms are, how delicate in expression.",
+    "audio_seconds": 9.01,
+    "seconds": 1.299,
+    "word_errors": 0,
+    "reference_words": 18
+  },
+  {
+    "case": "instructions",
+    "kind": "synthetic",
+    "model": "parakeet",
+    "reference": "Please change the button colour. Do not change the login behaviour. Keep the existing keyboard shortcuts. Actually make the button green instead of blue. Run the tests before you finish. Do not deploy anything yet.",
+    "text": "Please change the button color. Do not change the login behavior. Keep the existing keyboard shortcuts. Actually make the button green, instead of blue. Run the tests before you finish. Do not deploy anything yet.",
+    "audio_seconds": 18.984,
+    "seconds": 2.482,
+    "word_errors": 2,
+    "reference_words": 35
+  },
+  {
+    "case": "context",
+    "kind": "synthetic",
+    "model": "parakeet",
+    "reference": "There is a problem with the way the application handles the last few words when I stop speaking in the middle of a sentence. Please investigate the cause and preserve every instruction. Keep the final words.",
+    "text": "There is a problem with the way The application handles the last few words. When I stop speaking in the middle of a sentence. Please investigate the clause, and preserve every instruction. Keep the final words.",
+    "audio_seconds": 17.27,
+    "seconds": 2.241,
+    "word_errors": 1,
+    "reference_words": 36
+  },
+  {
+    "case": "deadline",
+    "kind": "synthetic",
+    "model": "parakeet",
+    "reference": "Please examine the application carefully and identify the problem with the keyboard shortcuts before making any changes to the way it records audio and sends the final words to the editor. Preserve the existing settings and make sure the application keeps working while I speak. Do not remove any instructions or replace the names with different words. Run the tests and explain exactly what changed and what still needs to be checked. Keep the final words.",
+    "text": "Please examine the application carefully, and identify the problem with the keyboard shortcuts before making any changes to the way it records audio, and sends the final words to the editor. Preserve the existing settings, and make sure the application keeps working while I speak. Do not remove any instructions, or replace the names with different words. Run the tests, and explain exactly what changed and what still needs to be checked. Keep the final words",
+    "audio_seconds": 30.175,
+    "seconds": 4.154,
+    "word_errors": 0,
+    "reference_words": 76
+  },
+  {
+    "case": "silence",
+    "kind": "silence",
+    "model": "parakeet",
+    "reference": "",
+    "text": "",
+    "audio_seconds": 1.0,
+    "seconds": 0.323,
+    "word_errors": 0,
+    "reference_words": 0
+  },
+  {
+    "summary": "natural",
+    "model": "parakeet",
+    "word_errors": 4,
+    "reference_words": 174,
+    "seconds": 11.28,
+    "audio_seconds": 71.465,
+    "peak_rss_mib": 1373.4
+  },
+  {
+    "summary": "synthetic",
+    "model": "parakeet",
+    "word_errors": 3,
+    "reference_words": 147,
+    "seconds": 8.877,
+    "audio_seconds": 66.429,
+    "peak_rss_mib": 1373.4
+  },
+  {
+    "summary": "silence",
+    "model": "parakeet",
+    "word_errors": 0,
+    "reference_words": 0,
+    "seconds": 0.323,
+    "audio_seconds": 1.0,
+    "peak_rss_mib": 1373.4
+  }
+]

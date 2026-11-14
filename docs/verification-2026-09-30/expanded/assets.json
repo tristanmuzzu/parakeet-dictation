@@ -1,0 +1,78 @@
+{
+  "parakeet-native-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/parakeet-tdt-0.6b-v3-Q8_0.gguf",
+    "repo": "handy-computer/parakeet-tdt-0.6b-v3-gguf",
+    "revision": "90f082450fcbacdb54e5900c44ef697c9ea59622",
+    "sha256": "5859f77944efcd8eafa23a6350731960b2b55b2203df51f319665c807d802cc7",
+    "size": 739508576
+  },
+  "qwen-native-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/Qwen3-ASR-1.7B-Q8_0.gguf",
+    "repo": "handy-computer/Qwen3-ASR-1.7B-gguf",
+    "revision": "3555bd238a8572bbace3ebf60d23b036dc0a5dbe",
+    "sha256": "9a0d81792dfea2d5f278b8a63deb3ea6e02139ce42c2301f32ea19c4f77526b7",
+    "size": 2185030624
+  },
+  "unified-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/parakeet-unified-en-0.6b-Q8_0.gguf",
+    "repo": "handy-computer/parakeet-unified-en-0.6b-gguf",
+    "revision": "d5249700b2382bf5c5024c2421d101b8db54a629",
+    "sha256": "4b50b6dd862bf6e346929aaf4f5eaacec003bfa3f56462d6c874b41ef2f38795",
+    "size": 731357568
+  },
+  "nemotron-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/nemotron-3.5-asr-streaming-0.6b-Q8_0.gguf",
+    "repo": "handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
+    "revision": "8139c4ec14bdc45c361adf8d57c27c28e7478272",
+    "sha256": "b94545b313b3223fda7b2857a52681da813935c2127643d1e9ff0c23d988089c",
+    "size": 751094240
+  },
+  "cohere-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/cohere-transcribe-03-2026-Q8_0.gguf",
+    "repo": "handy-computer/cohere-transcribe-03-2026-gguf",
+    "revision": "ab667acedcb5d8d56837ef3ed3568c3ad50dde47",
+    "sha256": "931916663432fd895423a4291a8400221802b288967ca2d435fc5e3141c9e71e",
+    "size": 2410655232
+  },
+  "moonshine-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/moonshine-streaming-medium-Q8_0.gguf",
+    "repo": "handy-computer/moonshine-streaming-medium-gguf",
+    "revision": "0f99e956a9e63d591ddd7f2a20dfead255e96c68",
+    "sha256": "f7c9564249b508f6012927ec4f9e536087da53a7047f858ca9975bea5f75299e",
+    "size": 295793568
+  },
+  "granite-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/granite-speech-5.0-470m-turboctc-Q8_0.gguf",
+    "repo": "handy-computer/granite-speech-5.0-470m-turboctc-gguf",
+    "revision": "2b0b44d0d6c8b94a2e4f04a2cf3ec6a5c054463b",
+    "sha256": "0408fe0b33be19af5be423d8ba6b43768608b6f065e1ac97b78c84b55c140738",
+    "size": 505606496
+  },
+  "runtime": {
+    "version": "transcribe.cpp 0.2.4",
+    "commit": "4807eda",
+    "archive_sha256": "28b22a523a25b41d59ff91147b6f79f35330663c92c22e483d15d6f4dc0cfc9a",
+    "python_wheel_sha256": "9ba8d54ada60ffb2f182dd7ae6fd84f478f90ec1426d7b66bfb2396ff3bfc261"
+  },
+  "qwen-native-q4-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/Qwen3-ASR-1.7B-Q4_K_M.gguf",
+    "repo": "handy-computer/Qwen3-ASR-1.7B-gguf",
+    "revision": "3555bd238a8572bbace3ebf60d23b036dc0a5dbe",
+    "sha256": "b7afe3674f653fa84f712ed2440353c6e7cf7f93697fef76b05a26538b24844e",
+    "size": 1319830496
+  },
+  "cohere-q4-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/cohere-transcribe-03-2026-Q4_K_M.gguf",
+    "repo": "handy-computer/cohere-transcribe-03-2026-gguf",
+    "revision": "ab667acedcb5d8d56837ef3ed3568c3ad50dde47",
+    "sha256": "0ea56826d8bd5d74b7143a4a04e022dc1bb75452cfae49d98b6acb0c1d16a1fb",
+    "size": 1558162944
+  },
+  "whisper-native-asset": {
+    "path": "/home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/whisper-large-v3-turbo-Q8_0.gguf",
+    "repo": "handy-computer/whisper-large-v3-turbo-gguf",
+    "revision": "ceea6c8a94a21ab85be244d311e874a39344dbf5",
+    "sha256": "b2e30cc286bc9f3aba4db9099fc7403543497c05ce7100d0d83091ddfd25a183",
+    "size": 886381760
+  }
+}

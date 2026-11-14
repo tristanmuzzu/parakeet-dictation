@@ -1,0 +1,93 @@
+[
+  {
+    "finding": "A01 short voiced tail discarded",
+    "evidence": {
+      "cut_seconds": 20.01,
+      "discarded_tail_seconds": 0.18
+    }
+  },
+  {
+    "finding": "A02 partial transcript hides missing segment",
+    "evidence": {
+      "last_reply": "text",
+      "submitted": 2,
+      "returned_texts": [
+        "Keep this"
+      ]
+    }
+  },
+  {
+    "finding": "A02 partial transcript hides missing segment",
+    "evidence": {
+      "last_reply": "asr_error",
+      "submitted": 2,
+      "returned_texts": [
+        "Keep this"
+      ]
+    }
+  },
+  {
+    "finding": "A03 worker reply has no deadline",
+    "evidence": "consumer stays blocked until mock worker released"
+  },
+  {
+    "finding": "A04 delivery result unavailable",
+    "evidence": {
+      "clipboard_ok": false,
+      "injection_called": false,
+      "result": null,
+      "target_checked": false
+    }
+  },
+  {
+    "finding": "A04 delivery result unavailable",
+    "evidence": {
+      "clipboard_ok": true,
+      "injection_called": true,
+      "result": null,
+      "target_checked": false
+    }
+  },
+  {
+    "finding": "A05 sends Enter despite unconfirmed delivery",
+    "evidence": "stop path calls Enter after paste returns None"
+  },
+  {
+    "finding": "A06 cancel ignored during processing",
+    "evidence": "busy session receives no cancel call"
+  },
+  {
+    "finding": "A07 stale inline command survives trailing speech",
+    "evidence": "'Please send the example tomorrow' fires Enter"
+  },
+  {
+    "finding": "A08 command grammar corrupts ordinary endings",
+    "evidence": "'choose the other one' types digit; 'send!' is not a command"
+  },
+  {
+    "finding": "A09 cleanup deletes meaningful speech",
+    "evidence": "removes grammatical 'had had' and German 'um'"
+  },
+  {
+    "finding": "A10 installer aborts on non-conflicting shortcut",
+    "evidence": {
+      "exit_status": 1,
+      "writes_attempted": false
+    }
+  },
+  {
+    "finding": "A11 calibration learns speech as noise",
+    "evidence": {
+      "voiced_input_seconds": 4,
+      "classified_speech_seconds": 0.27
+    }
+  },
+  {
+    "finding": "A12 cancelled feeder can read next session audio",
+    "evidence": "a pending drain reads the replacement global frames; no session ownership check"
+  },
+  {
+    "finding": "A13 fuzzy dictionary erases intervening numbers",
+    "evidence": "synthetic entry 'stable release' changes 'stable 42 release' to 'stable release'"
+  }
+]

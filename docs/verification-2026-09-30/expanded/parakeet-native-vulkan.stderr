@@ -1,0 +1,35 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV RENOIR) (radv) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+load_backend: loaded Vulkan backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-vulkan.so
+load_backend: loaded CPU backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-cpu-haswell.so
+parakeet: using vulkan backend: Vulkan0
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 13 iters, 0 tokens, T_enc=13  enc_proj=0.4 ms  pred=1.6 ms  joint=19.0 ms  conf=0.0 ms  total=21.1 ms  per_iter=1589 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 38 iters, 32 tokens, T_enc=74  enc_proj=0.9 ms  pred=78.7 ms  joint=73.4 ms  conf=3.3 ms  total=156.3 ms  per_iter=4003 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 24 iters, 21 tokens, T_enc=61  enc_proj=0.5 ms  pred=41.4 ms  joint=38.2 ms  conf=2.1 ms  total=82.2 ms  per_iter=3318 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 66 iters, 61 tokens, T_enc=157  enc_proj=1.9 ms  pred=157.8 ms  joint=135.9 ms  conf=6.4 ms  total=302.0 ms  per_iter=4450 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 52 iters, 45 tokens, T_enc=124  enc_proj=1.2 ms  pred=126.6 ms  joint=123.3 ms  conf=5.8 ms  total=257.0 ms  per_iter=4806 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 161 iters, 138 tokens, T_enc=368  enc_proj=4.4 ms  pred=394.1 ms  joint=277.3 ms  conf=17.2 ms  total=693.0 ms  per_iter=4170 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 41 iters, 38 tokens, T_enc=113  enc_proj=1.0 ms  pred=74.4 ms  joint=61.6 ms  conf=4.2 ms  total=141.2 ms  per_iter=3317 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 86 iters, 77 tokens, T_enc=238  enc_proj=1.9 ms  pred=144.0 ms  joint=131.5 ms  conf=8.6 ms  total=286.0 ms  per_iter=3204 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 77 iters, 66 tokens, T_enc=216  enc_proj=2.0 ms  pred=147.9 ms  joint=142.8 ms  conf=7.1 ms  total=299.8 ms  per_iter=3775 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 159 iters, 149 tokens, T_enc=378  enc_proj=2.7 ms  pred=315.9 ms  joint=281.0 ms  conf=18.5 ms  total=618.2 ms  per_iter=3754 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 57 iters, 56 tokens, T_enc=133  enc_proj=1.6 ms  pred=98.2 ms  joint=83.8 ms  conf=5.5 ms  total=189.1 ms  per_iter=3192 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 80 iters, 75 tokens, T_enc=168  enc_proj=1.8 ms  pred=156.3 ms  joint=134.4 ms  conf=8.7 ms  total=301.2 ms  per_iter=3634 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 59 iters, 53 tokens, T_enc=138  enc_proj=1.4 ms  pred=120.9 ms  joint=108.7 ms  conf=6.1 ms  total=237.2 ms  per_iter=3892 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 13 iters, 0 tokens, T_enc=13  enc_proj=0.4 ms  pred=2.5 ms  joint=38.1 ms  conf=0.0 ms  total=41.0 ms  per_iter=3121 us
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+decoder: 22 iters, 0 tokens, T_enc=26  enc_proj=0.4 ms  pred=2.1 ms  joint=43.2 ms  conf=0.0 ms  total=45.7 ms  per_iter=2057 us

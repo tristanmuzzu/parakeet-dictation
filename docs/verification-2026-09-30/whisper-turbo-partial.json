@@ -1,0 +1,29 @@
+[
+  {
+    "event": "ready",
+    "model": "whisper-turbo",
+    "seconds": 22.458
+  },
+  {
+    "case": "1272-128104-0000",
+    "kind": "natural",
+    "model": "whisper-turbo",
+    "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+    "text": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+    "audio_seconds": 5.855,
+    "seconds": 35.011,
+    "word_errors": 1,
+    "reference_words": 17
+  },
+  {
+    "case": "1272-128104-0001",
+    "kind": "natural",
+    "model": "whisper-turbo",
+    "reference": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+    "text": "nor is mr quilter's manner less interesting than his matter",
+    "audio_seconds": 4.815,
+    "seconds": 33.973,
+    "word_errors": 1,
+    "reference_words": 11
+  }
+]

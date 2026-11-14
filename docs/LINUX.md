@@ -84,6 +84,14 @@ The model stays warm by default on Linux. `PARAKEET_IDLE_UNLOAD_SEC` can unload
 it after an idle timeout, at the cost of the next take's reload delay.
 `PARAKEET_INPUT_DEVICE` can select a microphone; inspect your device names first.
 
+While recording, desktop playback fades to silence over about 1.5 seconds.
+Stopping or cancelling fades it back to its previous volume over 1.5 seconds.
+Music and videos keep playing silently; their playback position is not paused.
+Microphone levels and existing output mute states are unchanged. This uses
+`pactl` (PulseAudio or PipeWire's PulseAudio compatibility service); without it,
+dictation still works but playback fading is unavailable. A separate helper
+restores playback if the recorder exits unexpectedly.
+
 Text stays on the clipboard. `transcripts.log` and `history.sqlite3` keep local
 history. No microphone audio is saved by the app. These files and settings are
 gitignored; keep them out of bug reports and commits.

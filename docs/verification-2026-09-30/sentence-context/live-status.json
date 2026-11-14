@@ -1,0 +1,14 @@
+{
+  "recording": false,
+  "busy": false,
+  "model_ready": true,
+  "continuous": false,
+  "version": "0.2.0-dev",
+  "build": "c5d2e9329605",
+  "model": "CohereLabs/cohere-transcribe-03-2026 (English, Vulkan Q8)",
+  "cleanup": false,
+  "light_edit": false,
+  "editor": "disabled",
+  "pid": 309807,
+  "worker_pid": 309844
+}

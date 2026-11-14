@@ -1,0 +1,9 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV RENOIR) (radv) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+load_backend: loaded Vulkan backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-vulkan.so
+load_backend: loaded CPU backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-cpu-haswell.so
+parakeet: using vulkan backend: Vulkan0
+decoder (rnnt): 14 iters, 0 tokens, T_enc=14  enc_proj=0.6 ms  pred=2.1 ms  joint=27.5 ms  conf=0.0 ms  total=30.2 ms
+decoder (rnnt): 212 iters, 78 tokens, T_enc=134  enc_proj=1.9 ms  pred=150.7 ms  joint=485.6 ms  conf=14.1 ms  total=652.4 ms
+decoder (rnnt): 265 iters, 96 tokens, T_enc=169  enc_proj=2.0 ms  pred=177.7 ms  joint=614.3 ms  conf=16.9 ms  total=810.9 ms
+decoder (rnnt): 139 iters, 0 tokens, T_enc=139  enc_proj=1.7 ms  pred=2.4 ms  joint=306.9 ms  conf=0.0 ms  total=310.9 ms

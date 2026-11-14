@@ -1,0 +1,93 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV RENOIR) (radv) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none
+load_backend: loaded Vulkan backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-vulkan.so
+load_backend: loaded CPU backend from /home/tristan/data/parakeet-dictation/speech/expanded-2026-09-30/runtime/transcribe-native-linux-x86_64-cpu-vulkan/libggml-cpu-haswell.so
+cohere: using vulkan backend: Vulkan0
+cohere: fused Q bias into pos_u/pos_v for 48 encoder blocks
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.0 MB (f16) (self: 1024 session x 8 layers, cross: 63 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 32.8 MB (f16) (self: 1024 session x 8 layers, cross: 25 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.3 MB (f16) (self: 1024 session x 8 layers, cross: 41 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.8 MB (f16) (self: 1024 session x 8 layers, cross: 90 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.0 MB (f16) (self: 1024 session x 8 layers, cross: 65 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 32.8 MB (f16) (self: 1024 session x 8 layers, cross: 25 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.2 MB (f16) (self: 1024 session x 8 layers, cross: 40 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.8 MB (f16) (self: 1024 session x 8 layers, cross: 89 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.0 MB (f16) (self: 1024 session x 8 layers, cross: 64 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 32.6 MB (f16) (self: 1024 session x 8 layers, cross: 18 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.0 MB (f16) (self: 1024 session x 8 layers, cross: 33 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.3 MB (f16) (self: 1024 session x 8 layers, cross: 75 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.6 MB (f16) (self: 1024 session x 8 layers, cross: 50 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 32.7 MB (f16) (self: 1024 session x 8 layers, cross: 23 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.4 MB (f16) (self: 1024 session x 8 layers, cross: 46 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.9 MB (f16) (self: 1024 session x 8 layers, cross: 94 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.2 MB (f16) (self: 1024 session x 8 layers, cross: 69 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 32.7 MB (f16) (self: 1024 session x 8 layers, cross: 22 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.4 MB (f16) (self: 1024 session x 8 layers, cross: 44 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.8 MB (f16) (self: 1024 session x 8 layers, cross: 90 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.0 MB (f16) (self: 1024 session x 8 layers, cross: 65 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.0 MB (f16) (self: 1024 session x 8 layers, cross: 32 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 33.3 MB (f16) (self: 1024 session x 8 layers, cross: 43 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 35.1 MB (f16) (self: 1024 session x 8 layers, cross: 100 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120
+cohere kv_cache: allocated 34.3 MB (f16) (self: 1024 session x 8 layers, cross: 75 T_enc x 8 layers)
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 30 to 60
+ggml_backend_sched_split_inputs_grow: increasing split inputs capacity from 60 to 120

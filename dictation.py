@@ -50,6 +50,9 @@ import numpy as np
 import linux_backend
 import screen_metrics
 
+# Created only by main(), so imports and synthetic tests never change audio.
+playback_ducker = None
+
 # On Linux the global hotkey comes from GNOME (see install-gnome-hotkeys.sh) and
 # text is inserted via wl-copy + ydotool; the `keyboard` package is neither
 # importable-without-root nor functional under Wayland. See linux_backend.py.
@@ -64,7 +67,7 @@ BASE_DIR = (os.path.dirname(sys.executable) if getattr(sys, "frozen", False)
 APP_VERSION = "0.2.0-dev"
 try:
     BUILD_ID = hashlib.sha256(b"".join((Path(BASE_DIR)/name).read_bytes()
-        for name in ("dictation.py","linux_backend.py","native_ui.py","app_store.py","prompt_editor.py","speech_models.py","qwen_speech.py","transcribe_speech.py"))).hexdigest()[:12]
+        for name in ("dictation.py","linux_backend.py","native_ui.py","app_store.py","prompt_editor.py","speech_models.py","qwen_speech.py","transcribe_speech.py","audio_ducking.py"))).hexdigest()[:12]
 except OSError:
     BUILD_ID = APP_VERSION
 
@@ -1415,6 +1418,8 @@ def start_recording():
         return
     state["recording"] = True
     state["busy"] = False
+    if playback_ducker is not None:
+        playback_ducker.set_recording(True)
     log.info("recording started")
     ui_q.put(("listen",) if state["continuous"] else ("show",))
 
@@ -1434,6 +1439,8 @@ def stop_and_transcribe():
         sess.capture_error = True
         log.exception("microphone close failed")
     stream = None
+    if playback_ducker is not None:
+        playback_ducker.set_recording(False)
     ui_q.put(("processing", sess.id))
     threading.Thread(target=_finish_take, args=(sess,), name="finish-take", daemon=True).start()
 
@@ -1738,6 +1745,8 @@ def cancel():
     state["continuous"] = False
     sess = session
     if sess is None:
+        if playback_ducker is not None:
+            playback_ducker.set_recording(False)
         ui_q.put(("hide",))
         return
     sess.cancel()
@@ -1752,6 +1761,8 @@ def cancel():
     session = None
     state["recording"] = False
     state["busy"] = False
+    if playback_ducker is not None:
+        playback_ducker.set_recording(False)
     touch_activity()
     log.info("recording cancelled")
     ui_q.put(("hide",))
@@ -2138,7 +2149,7 @@ class Overlay:
 
 
 def main():
-    global app_store, overlay, prompt_editor
+    global app_store, overlay, prompt_editor, playback_ducker
     if not IS_LINUX:
         import tkinter as tk
         import keyboard
@@ -2149,6 +2160,9 @@ def main():
         return
 
     if IS_LINUX:
+        from audio_ducking import PlaybackDucker
+        playback_ducker = PlaybackDucker()
+        playback_ducker.start()
         # GNOME owns the key grab and pokes us over the lock socket, so the
         # single-instance port doubles as the command channel.
         linux_backend.serve_commands(_lock_sock, {
@@ -2303,6 +2317,8 @@ def main():
     try:
         root.mainloop()
     finally:
+        if playback_ducker is not None:
+            playback_ducker.close()
         if prompt_editor is not None:
             prompt_editor.close()
         if worker_conn is not None:
