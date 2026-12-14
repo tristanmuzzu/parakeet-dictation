@@ -210,13 +210,32 @@ def test_hold_fades_down_then_restores_when_app_mic_closes():
     assert 5 < ended < 8
 
 
-def test_hold_restores_on_sigterm_even_if_mic_never_seen():
+def test_hold_restores_on_sigterm_before_mic_opens():
     audio = HoldAudio(lambda now: False)
     original = audio.outputs()
-    ended = run_hold(audio, stop_at=10)
+    ended = run_hold(audio, stop_at=3)
     assert any(v == (0, 0) for k, v in audio.calls if k[0] == 1)
     assert audio.outputs() == original
-    assert 10 < ended < 13
+    assert 3 < ended < 6
+
+
+def test_hold_restores_when_app_mic_never_opens():
+    # The hotkey started a hold but the app's take never began: no stop signal
+    # will come, so the grace period must end the silence, not HOLD_LIMIT.
+    audio = HoldAudio(lambda now: False)
+    original = audio.outputs()
+    ended = run_hold(audio)
+    assert any(v == (0, 0) for k, v in audio.calls if k[0] == 1)
+    assert audio.outputs() == original
+    assert a.HOLD_GRACE < ended < a.HOLD_GRACE + a.FADE_SECONDS + 1
+
+
+def test_hold_keeps_fading_when_mic_opens_late_within_grace():
+    audio = HoldAudio(lambda now: 5 < now < 20)
+    original = audio.outputs()
+    ended = run_hold(audio)
+    assert audio.sinks[1, "speakers"] == original[1, "speakers"]
+    assert 21 < ended < 24
 
 
 def test_hold_has_a_time_limit():

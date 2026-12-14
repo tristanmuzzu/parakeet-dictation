@@ -165,9 +165,10 @@ def run_helper(fd):
 
 # Hold mode: fade for another app's dictation (dictate-route starts this for the
 # Claude desktop mic). Restores on SIGTERM, when that app's mic stream closes,
-# or after HOLD_LIMIT, so a missed stop never leaves the desktop silent.
+# when the mic never opens within HOLD_GRACE, or after HOLD_LIMIT, so a missed
+# stop never leaves the desktop silent.
 HOLD_LIMIT = 15 * 60
-HOLD_GRACE = 6.0      # the app gets this long to open its mic before we rely on SIGTERM alone
+HOLD_GRACE = 6.0      # no mic stream from the app by then: its take never started
 HOLD_GAP = 1.0        # a mic stream gone this long means the app stopped recording
 
 
@@ -193,6 +194,7 @@ def run_hold(binary, audio=None, clock=time.monotonic, sleep=time.sleep):
                     pass
                 reason = ("signal" if stop else
                           "mic closed" if seen and now - last_seen > HOLD_GAP else
+                          "mic never opened" if not seen and now - start > HOLD_GRACE else
                           "limit" if now - start > HOLD_LIMIT else None)
                 if reason:
                     log.info("hold ended: %s", reason)
